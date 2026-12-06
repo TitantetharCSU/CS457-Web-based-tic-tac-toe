@@ -42,13 +42,3 @@ This starts a server in a background thread, opens two real TCP clients, plays f
 The core messages are `CONNECT`, `LOBBY_WAIT`, `GAME_START`, `MOVE`, `STATE_UPDATE`, `ERROR`, `GAME_OVER`, `DISCONNECT`. `SCORE_UPDATE` extends the original Sprint 1 blueprint to satisfy Sprint 2 score synchronization. `NEW_ROUND` is an additional client request for replay. All messages have `type`, `game_id`, `player_id`, and `payload` and are encoded as single-line JSON followed by `\n`.
 
 The server assigns `X`/`O`, maintains an authoritative nine-cell board (empty is JSON `null`), and rejects invalid, occupied, and out-of-turn moves. Each accepted client has a dedicated worker thread. A shared `threading.Lock` protects matchmaking, board, turn, scores, and message ordering; a separate per-peer lock protects socket writes. All broadcasts are sent sequentially to both clients (not literally at the same instant).
-
-## Add to GitHub
-
-Copy `server.py`, `client.py`, `test_gameplay.py`, and `gameplay_log.txt` into the repository, then:
-
-```bash
-git add server.py client.py test_gameplay.py gameplay_log.txt
-git commit -m "Implement threaded TCP Tic-Tac-Toe server and CLI client"
-git push origin main
-```
