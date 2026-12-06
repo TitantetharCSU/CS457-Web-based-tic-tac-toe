@@ -1,0 +1,10 @@
+[SERVER] Listening on 0.0.0.0:44115
+[JOIN] TCP connection from ('127.0.0.1', 49256)
+[JOIN] TCP connection from ('127.0.0.1', 49272)
+[GAME] game-ae88d0e1: Alice (X) vs Bob (O)
+[MOVE] game-ae88d0e1: Alice (X) -> 0
+[PAUSED] Alice: 60s to reconnect
+[JOIN] TCP connection from ('127.0.0.1', 49284)
+[RESUME] Alice: game-ae88d0e1
+[MOVE] game-ae88d0e1: Bob (O) -> 3
+PASS: disconnect, pause, resume, state preservation and continued gameplay
