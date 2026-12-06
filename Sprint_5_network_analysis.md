@@ -216,6 +216,6 @@ The following table is based on the imports in the current reconnection versions
 The standard-library approach keeps deployment simple and avoids third-party runtime dependencies. The application itself implements the finite state machine, message validation, JSON framing, score synchronization, and stateful reconnection rather than delegating those responsibilities to a networking framework.
 
 ## 7. Project Reflection
-# What went Right:
+### What went Right:
 
 
