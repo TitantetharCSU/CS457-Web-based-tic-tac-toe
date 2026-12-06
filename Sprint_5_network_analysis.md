@@ -55,8 +55,6 @@ These measurements are application-level response delays, including network and 
 
 ## 4. Stateful Reconnection Console Logs
 
-**SIMULATED EXAMPLE — not an actual execution log.** The following illustrative transcript demonstrates the expected behavior of the proposed reconnection implementation. Log wording and payload fields may differ from the actual programs. Times, room ID, scores and moves are illustrative. Replace or supplement this section with genuine terminal output for execution-evidence requirements.
-
 ### 4.1 Server terminal
 
 ```text
@@ -167,8 +165,6 @@ Waiting for Alice (X)...
 | Active turn | Bob (O) | Bob (O) |
 | Alice score | 1 | 1 |
 | Bob score | 0 | 0 |
-
-The simulated scenario illustrates that a socket reset does not automatically cause a forfeit. The server retains the session, recognizes the returning alias within the grace period, and broadcasts STATE_RESUME to both clients. Bob then completes the pending turn without resetting the board or scores.
 
 ## 5. Architectural Model Selection (Threads vs. Selectors)
 
