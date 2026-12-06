@@ -217,5 +217,7 @@ The standard-library approach keeps deployment simple and avoids third-party run
 
 ## 7. Project Reflection
 ### What went Right:
-
+The whole project went exceedingly well there were no major issues only small tweaks and adjustments to how the game works to get it just right.
+### What could be improved
+Complexity this was a very basic project with basically no hurdles outside of getting CLI to cooperate inside CML. I honestly wish I had gone with something harder because with AI to help and the vast knowledge of the internet I didn't do any of these sprints before the day they were due.
 
