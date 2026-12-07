@@ -1,3 +1,5 @@
+### Video Walkthrough link
+https://youtu.be/MQMSOnxooMk
 # Sprint 5: Degraded Network Analysis and Stateful Reconnection
 
 ![Link conditions for Gi0/3](link_conditions_gi0_3.png)
